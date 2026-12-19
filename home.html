@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <section class="section">
+        <div><!-- div principale de toute la page -->
+
+            <!------------------------------------ HEADER ------------------------------------>
+            <article class="contenu-tete">
+                <div class="tete"><!-- div du header -->
+
+                    <div class="logo"><!-- div du logo -->
+                        <img class="image_logo" src="image/logo.png" alt="image indisponible">
+                    </div>
+
+                    <div class="titre-bouton"><!-- centre le titre et les boutons -->
+                        <div></div><!-- centre les boutons et le titre -->
+
+                        <div><!-- div du titre -->
+                            <h1 class="alfa-slab-one-regular">Gravity Rush</h1>
+                        </div>
+
+                        <div class="centre_b"><!-- aligne les boutons -->
+                            <button class="bouton" onclick="affiche('home');">
+                                Home
+                            </button>
+                            <button class="bouton" onclick="affiche('personage');">
+                                Personnage
+                            </button>
+                            <button class="bouton" onclick="affiche('carte');">
+                                Carte
+                            </button>
+                        </div>
+                    </div>
+                    <button class="mode" onclick="green();"></button> 
+
+                    <div class="titre-logo"></div><!-- div vide qui sert à centrer le titre et le logo -->
+                </div>
+            </article>
+
+            <!------------------------------------ PAGE HOME ------------------------------------>
+            <div class="page vue active" id="home">
+
+                <article class="corp_image">
+                    <img class="image" src="image/gravity_rush_with_title2.png" alt="image indisponible">
+                </article>
+
+                <article class="corp_des">
+                    <div class="trailer_1">
+                        <iframe
+                            src="https://www.youtube.com/embed/wMGaMOyr0GI"
+                            frameborder="0"
+                            title="Trailer du 1"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="description_1">
+                        <p>Gravity Rush est un jeu d'action-aventure développé par Japan Studio (SIE) et sorti en 2012 sur PlayStation Vita, avant d'avoir droit à une version remasterisée sur PS4 en 2015. Le jeu se distingue par son gameplay unique basé sur la manipulation de la gravité, sa direction artistique inspirée de la bande dessinée franco-belge (notamment Moebius), et son ambiance steampunk flottant entre plusieurs styles visuels.</p>
+                        <p>L'histoire suit Kat, une jeune femme amnésique qui se réveille dans la cité flottante d'Hekseville, accompagnée d'un mystérieux chat noir cosmique nommé Dusty. Ce compagnon lui confère le pouvoir de manipuler la gravité : elle peut chuter dans n'importe quelle direction, planer, et effectuer des attaques en piqué dévastatrices.</p>
+                        <p>Hekseville est une ville construite sur plusieurs strates flottant dans le vide, menacée par des créatures mystérieuses appelées les Nevi, qui apparaissent depuis des failles gravitationnelles. Kat devient une justicière urbaine, aidant les habitants tout en cherchant à percer le mystère de son passé et de ses pouvoirs.</p>
+                        <p>Le jeu mêle exploration en monde ouvert, combats aériens acrobatiques et une narration en plusieurs épisodes façon bande dessinée, avec des cases dessinées à la main pour ponctuer l'histoire.</p>
+                    </div>
+                </article>
+
+                <article class="corp_image">
+                    <img class="image" src="image/gravity_rush_2_1233x366_full.png" alt="image indisponible">
+                </article>
+
+                <article class="corp_des">
+                    <div class="description_2">
+                        <p>Gravity Rush 2 est sorti en 2017 sur PS4, en suite directe du premier épisode. Il reprend le système de gravité qui a fait la réputation de la série, tout en élargissant considérablement le monde, les mécaniques de jeu et la narration.</p>
+                        <p>Kat, ayant perdu la mémoire de ses aventures passées, se retrouve séparée de ses alliés et d'Hekseville. Recueillie par une communauté minière flottante, elle doit reconstruire sa vie tout en retrouvant peu à peu ses souvenirs.</p>
+                        <p>Elle traverse des sociétés flottantes aux conditions de vie très inégales, entre quartiers riches et cités minières pauvres, affrontant à nouveau les Nevi et découvrant un complot politique menaçant l'équilibre du monde.</p>
+                        <p>Le jeu approfondit le gameplay avec deux nouveaux styles de gravité (Jupiter et Lunaire), pour plus de puissance ou de rapidité, dans un monde plus vaste à la narration plus mature.</p>
+                    </div>
+                    <div class="trailer_2">
+                        <iframe
+                            src="https://www.youtube.com/embed/mPu7GKzqKeM"
+                            frameborder="0"
+                            title="Trailer du 2"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </article>
+            </div>
+
+            <!------------------------------------ PAGE PERSONNAGES ------------------------------------>
+            <div class="page vue" id="personage">
+                <div class="page">
+                    <div class="espace"></div>
+
+                    <!-- Kat -->
+                    <div class="corp_des">
+                        <div class="persopng">
+                            <img class="image_logo" src="image/kate.png" alt="image indisponible">
+                        </div>
+                        <div class="persotext">
+                            <p><strong>Kat</strong> : Héroïne de la série, une jeune femme qui se réveille amnésique dans la cité flottante d'Hekseville, accompagnée d'un mystérieux chat noir cosmique nommé Dusty. Celui-ci lui confère le pouvoir de manipuler la gravité, chuter dans n'importe quelle direction et effectuer des attaques en piqué. Devenue justicière urbaine, elle aide les habitants tout en cherchant à percer le mystère de son passé, de ses pouvoirs et de ses origines liées au sommet du Pilier du Monde. Naïve mais pleine de bonne volonté, elle traverse plusieurs mondes et affronte de nombreuses menaces pour protéger ceux qu'elle aime.</p>
+                        </div>
+                    </div>
+
+                    <!-- Raven -->
+                    <div class="corp_des">
+                        <div class="persotext">
+                            <p><strong>Raven</strong> : D'abord présentée comme une rivale de Kat, elle possède les mêmes pouvoirs gravitationnels et est accompagnée d'un corbeau. On découvre qu'elle a grandi enfant dans la cité engloutie de Boutoume et qu'elle a été manipulée par le maire D'nelica, qui lui avait promis de sauver les enfants disparus si elle empêchait Kat de restaurer les quartiers de la ville. Après de nombreux affrontements, elle devient une alliée fidèle de Kat, partageant avec elle un lourd passé et une quête commune pour retrouver les enfants perdus.</p>
+                        </div>
+                        <div class="persopng">
+                            <img class="image_logo" src="image/riven.png" alt="image indisponible">
+                        </div>
+                    </div>
+
+                    <!-- Syd -->
+                    <div class="corp_des">
+                        <div class="persopng">
+                            <img class="image_logo" src="image/syd.png" alt="image indisponible">
+                        </div>
+                        <div class="persotext">
+                            <p><strong>Syd</strong> : Jeune policier maladroit et ami de longue date de Kat, souvent tourné en dérision pour sa gaucherie. Il croise régulièrement le chemin de Kat, notamment lors de l'affaire des pierres sacrées où il se fait piéger et usurper son identité par le criminel Alias. Malgré son rôle plutôt secondaire et comique au départ, il gagne en importance dans Gravity Rush 2 en intégrant les forces militaires après la fusion de la police avec l'armée, allant jusqu'à commettre une trahison pour tenter de sauver Kat.</p>
+                        </div>
+                    </div>
+
+                    <!-- Cecie -->
+                    <div class="corp_des">
+                        <div class="persotext">
+                            <p><strong>Cecie</strong> : Fille adoptive de Lisa, la dirigeante de la communauté minière de Banga, elle est décrite comme timide, discrète et réservée, mais profondément loyale envers sa mère adoptive. Capturée par le Conseil et retenue prisonnière dans le moteur de Neu Hiraleon, elle est sauvée par Kat et Raven, mais des cristaux mystérieux apparaissent alors sur son visage. Elle finit par se transformer en Durga Angel, une entité puissante compatible avec son corps, et combat aux côtés de Kat lors des affrontements finaux, notamment contre la Force Destructrice, où elle est presque tuée avant de survivre et de prendre la relève de Lisa à la tête de Banga.</p>
+                        </div>
+                        <div class="persopng">
+                            <img class="image_logo" src="image/cecie.png" alt="image indisponible">
+                        </div>
+                    </div>
+
+                    <!-- Gade -->
+                    <div class="corp_des">
+                        <div class="persopng">
+                            <img class="image_logo" src="image/grade.png" alt="image indisponible">
+                        </div>
+                        <div class="persotext">
+                            <p><strong>Gade</strong> : Vieil homme énigmatique rencontré par Kat après une série d'indices menant à son « destin ». Il prétend être le créateur du monde et possède un pouvoir extraordinaire : ouvrir, depuis son manteau, un portail vers une dimension parallèle contenant les quartiers disparus d'Hekseville. Il guide Kat à travers ces dimensions pour qu'elle y affronte les Nevi et restaure progressivement les districts perdus de la ville, jouant ainsi un rôle clé dans la progression de l'intrigue du premier jeu.</p>
+                        </div>
+                    </div>
+
+                    <!-- Cyanea -->
+                    <div class="corp_des">
+                        <div class="persotext">
+                            <p><strong>Cyanea</strong> : Enfant mystérieuse rencontrée dans la cité engloutie de Boutoume, aux côtés de Kat et Raven qui protègent les enfants de la menace du Nushi. En transe, possédée par une entité appelée Gardien des Rêves, elle révèle être la Créatrice du monde à travers ses rêves et plonge Kat dans une vision lui révélant ses origines et le lourd fardeau qu'elle porte. Elle disparaît puis réapparaît à plusieurs reprises au fil de l'histoire, restant l'un des personnages les plus liés aux mystères fondamentaux de l'univers du jeu.</p>
+                        </div>
+                        <div class="persopng">
+                            <img class="image_logo" src="image/cyanea.png" alt="image indisponible">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <!------------------------------------ PAGE cart ------------------------------------>
+            <div class="page vue" id="cart">
+                <div class="page">
+                    <div class="jeu">
+                        <div class="carte_a">
+                            <div class="cart_tete">
+                                <div class="cart_nom" >kate</div>
+                                <div class="cart_nom" id="pv_kate">3</div>
+                            </div>
+                            <div class="cart_corp">
+                                <button class="cart_bouton" onclick="joueur(1)">attaque</button>
+                                <button class="cart_bouton" onclick="joueur(2)">défense</button>
+                                <button class="cart_bouton" onclick="joueur(3)">charge</button>
+                            </div>
+                        </div> 
+                        <div class="pillier">
+                            <div class="box_partie" id="box"></div>
+                        </div>
+                        <div class="carte_b">
+                            <div class="cart_tete">
+                                <div class="cart_nom" >raven</div>
+                                <div class="cart_nom" id="pv_raven">3</div>
+                            </div>
+                            <div class="cart_corp">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
